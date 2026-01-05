@@ -1,0 +1,11 @@
+Video URL:
+https://par3tial.github.io/player/?list=https://raw.githubusercontent.com/par3tial/2ce4821d9c89ed7f/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://par3tial.github.io/player/?list=https://raw.githubusercontent.com/par3tial/2ce4821d9c89ed7f/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/27nr0fW3/Toonworld4all-A-Salad-Bowl-of-Eccentrics-S01-E01-1080p-HEVC-10bit-CR-WEB-DL-Dual-Audio-ESub-thumbna.jpg
+
+Subtitles:
+  - eng (English [Full] - Toonworld4all.me): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/6ab9d8db910b8638_eng_0.ass
